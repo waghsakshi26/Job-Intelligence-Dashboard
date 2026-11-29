@@ -1,0 +1,16 @@
+role,location_type,posting_count,percent_of_role_postings
+Data Engineer,City,14463,75.8734655335222
+Data Engineer,Unspecified,2718,14.258734655335223
+Data Engineer,Remote,1881,9.867799811142588
+Data Scientist,City,9999,75.29934483018299
+Data Scientist,Unspecified,2249,16.93651630393855
+Data Scientist,Remote,1031,7.764138865878454
+Data Analyst,City,2725,44.51886946577356
+Data Analyst,Unspecified,2344,38.294396340467244
+Data Analyst,Remote,1052,17.18673419375919
+Senior Data Engineer,City,3125,71.78957041121066
+Senior Data Engineer,Unspecified,623,14.311968757178958
+Senior Data Engineer,Remote,605,13.898460831610384
+Senior Data Scientist,City,1808,72.72727272727273
+Senior Data Scientist,Unspecified,442,17.779565567176185
+Senior Data Scientist,Remote,236,9.493161705551085

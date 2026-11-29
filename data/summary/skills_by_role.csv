@@ -1,0 +1,51 @@
+role,skill_rank,skill,posting_count,percent_of_role_postings_with_skills
+Data Engineer,1,sql,12993,72.3199376600245
+Data Engineer,2,python,11568,64.38828899031503
+Data Engineer,3,spark,7157,39.8363575642881
+Data Engineer,4,aws,6993,38.923522208616276
+Data Engineer,5,azure,6819,37.955026160525435
+Data Engineer,6,java,4023,22.392296560169207
+Data Engineer,7,hadoop,3999,22.258710898363574
+Data Engineer,8,scala,3667,20.41077591005232
+Data Engineer,9,databricks,3591,19.987754647667817
+Data Engineer,10,kafka,3477,19.35322275409106
+Data Scientist,1,python,9248,80.3894297635605
+Data Scientist,2,sql,6367,55.34596662030597
+Data Scientist,3,r,4327,37.61300417246175
+Data Scientist,4,aws,2580,22.426981919332405
+Data Scientist,5,tableau,2426,21.088317107093186
+Data Scientist,6,spark,2391,20.784075104311544
+Data Scientist,7,tensorflow,2375,20.644993045897078
+Data Scientist,8,azure,2107,18.315368567454797
+Data Scientist,9,pytorch,1817,15.794506258692628
+Data Scientist,10,hadoop,1778,15.455493741307372
+Data Analyst,1,sql,3159,64.05109489051095
+Data Analyst,2,python,2203,44.66747769667478
+Data Analyst,3,excel,2117,42.92376317923763
+Data Analyst,4,tableau,1667,33.79967558799676
+Data Analyst,5,power bi,1286,26.074614760746144
+Data Analyst,6,r,991,20.093268450932687
+Data Analyst,7,azure,512,10.381184103811842
+Data Analyst,8,sas,476,9.651257096512571
+Data Analyst,9,aws,452,9.164639091646391
+Data Analyst,10,powerpoint,372,7.542579075425791
+Senior Data Engineer,1,sql,3143,75.15542802486848
+Senior Data Engineer,2,python,2905,69.46437111429938
+Senior Data Engineer,3,spark,1993,47.65662362505978
+Senior Data Engineer,4,aws,1987,47.51315160210426
+Senior Data Engineer,5,azure,1625,38.85700621712099
+Senior Data Engineer,6,kafka,1040,24.868483978957435
+Senior Data Engineer,7,java,1037,24.796747967479675
+Senior Data Engineer,8,hadoop,994,23.768531802965086
+Senior Data Engineer,9,snowflake,991,23.696795791487325
+Senior Data Engineer,10,airflow,929,22.21425155428025
+Senior Data Scientist,1,python,1776,79.963980189104
+Senior Data Scientist,2,sql,1305,58.757316524088246
+Senior Data Scientist,3,r,750,33.76857271499325
+Senior Data Scientist,4,aws,648,29.176046825754163
+Senior Data Scientist,5,spark,503,22.64745610085547
+Senior Data Scientist,6,azure,490,22.062134173795588
+Senior Data Scientist,7,tensorflow,477,21.476812246735705
+Senior Data Scientist,8,tableau,424,19.090499774876182
+Senior Data Scientist,9,pytorch,416,18.730301665916254
+Senior Data Scientist,10,hadoop,323,14.542998649257092

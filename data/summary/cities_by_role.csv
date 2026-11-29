@@ -1,0 +1,51 @@
+role,city_rank,city,posting_count
+Data Engineer,1,Bengaluru,5039
+Data Engineer,2,Hyderabad,2280
+Data Engineer,3,Pune,1632
+Data Engineer,4,Chennai,1393
+Data Engineer,5,Mumbai,930
+Data Engineer,6,Gurugram,924
+Data Engineer,7,Delhi,476
+Data Engineer,8,Noida,391
+Data Engineer,9,Ahmedabad,116
+Data Engineer,10,Kolkata,106
+Data Scientist,1,Bengaluru,3465
+Data Scientist,2,Hyderabad,1226
+Data Scientist,3,Mumbai,920
+Data Scientist,4,Pune,919
+Data Scientist,5,Chennai,858
+Data Scientist,6,Gurugram,701
+Data Scientist,7,Delhi,523
+Data Scientist,8,Noida,430
+Data Scientist,9,Ahmedabad,84
+Data Scientist,10,Kolkata,83
+Data Analyst,1,Hyderabad,1290
+Data Analyst,2,Bengaluru,355
+Data Analyst,3,Mumbai,133
+Data Analyst,4,Pune,119
+Data Analyst,5,Gurugram,108
+Data Analyst,6,Chennai,107
+Data Analyst,7,Secunderabad,84
+Data Analyst,8,Indore,71
+Data Analyst,9,Noida,45
+Data Analyst,10,Delhi,43
+Senior Data Engineer,1,Bengaluru,1125
+Senior Data Engineer,2,Hyderabad,504
+Senior Data Engineer,3,Pune,368
+Senior Data Engineer,4,Chennai,283
+Senior Data Engineer,5,Gurugram,198
+Senior Data Engineer,6,Mumbai,155
+Senior Data Engineer,7,Delhi,105
+Senior Data Engineer,8,Noida,77
+Senior Data Engineer,9,Ahmedabad,29
+Senior Data Engineer,10,Kochi,24
+Senior Data Scientist,1,Bengaluru,693
+Senior Data Scientist,2,Hyderabad,269
+Senior Data Scientist,3,Pune,191
+Senior Data Scientist,4,Mumbai,150
+Senior Data Scientist,5,Chennai,142
+Senior Data Scientist,6,Gurugram,126
+Senior Data Scientist,7,Delhi,82
+Senior Data Scientist,8,Noida,58
+Senior Data Scientist,9,Ahmedabad,21
+Senior Data Scientist,10,Secunderabad,12
